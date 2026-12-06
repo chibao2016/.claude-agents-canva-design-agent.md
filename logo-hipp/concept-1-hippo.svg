@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="48" fill="#FFF6EC"/>
+  <!-- hippo head -->
+  <g transform="translate(200 150)">
+    <circle cx="-48" cy="-62" r="18" fill="#6C8CF5"/>
+    <circle cx="48" cy="-62" r="18" fill="#6C8CF5"/>
+    <circle cx="-48" cy="-62" r="8" fill="#F7A8B8"/>
+    <circle cx="48" cy="-62" r="8" fill="#F7A8B8"/>
+    <ellipse cx="0" cy="-10" rx="72" ry="62" fill="#6C8CF5"/>
+    <ellipse cx="0" cy="34" rx="88" ry="52" fill="#8FA9FF"/>
+    <circle cx="-26" cy="-22" r="8" fill="#1F2A44"/>
+    <circle cx="26" cy="-22" r="8" fill="#1F2A44"/>
+    <circle cx="-23" cy="-25" r="2.5" fill="#fff"/>
+    <circle cx="29" cy="-25" r="2.5" fill="#fff"/>
+    <ellipse cx="-30" cy="28" rx="9" ry="12" fill="#1F2A44"/>
+    <ellipse cx="30" cy="28" rx="9" ry="12" fill="#1F2A44"/>
+    <path d="M-28 58 Q0 74 28 58" stroke="#1F2A44" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="200" y="330" text-anchor="middle" font-family="Nunito, 'Arial Rounded MT Bold', Arial, sans-serif" font-weight="900" font-size="88" fill="#1F2A44" letter-spacing="2">hipp</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" rx="48" fill="#111318"/>
+  <g stroke="#FFFFFF" stroke-width="20" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(46 120)">
+    <!-- h -->
+    <path d="M10 0 V150 M10 92 Q10 60 42 60 Q74 60 74 92 V150"/>
+    <!-- i -->
+    <path d="M114 66 V150"/>
+    <!-- p p shared bowl ligature -->
+    <path d="M154 66 V200"/>
+    <path d="M154 108 Q154 66 188 66 Q222 66 222 108 Q222 150 188 150 Q154 150 154 108"/>
+    <path d="M244 108 V200" stroke="#FF5A5F"/>
+    <path d="M244 108 Q244 66 278 66 Q312 66 312 108 Q312 150 278 150 Q244 150 244 108" stroke="#FF5A5F"/>
+  </g>
+  <circle cx="160" cy="150" r="12" fill="#FF5A5F"/>
+</svg>
